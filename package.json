@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test:tds": "vitest run tests/tds",
+    "test:tds:bundle": "node scripts/check-client-bundle.mjs",
+    "test:tds:foundation": "node scripts/check-clean-foundation.mjs"
   },
   "dependencies": {
     "next": "16.3.8",
@@ -19,6 +22,10 @@
     "@types/react-dom": "^19.2.0",
     "eslint": "^9.0.0",
     "eslint-config-next": "16.3.8",
-    "typescript": "^5.9.0"
+    "typescript": "^5.9.0",
+    "vitest": "3.2.6"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
